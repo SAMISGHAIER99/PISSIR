@@ -1,0 +1,6 @@
+eclipse.preferences.version=1
+encoding//src/main/java/mqtt/IngressoManualeListener.java=UTF-8
+encoding//src/main/java/mqtt/UscitaManualePaidListener.java=UTF-8
+encoding//src/main/java/mqtt/UscitaManualeRequestListener.java=UTF-8
+encoding//src/main/java/persistence/Database.java=UTF-8
+encoding//src/main/java/rest/RestApi.java=UTF-8

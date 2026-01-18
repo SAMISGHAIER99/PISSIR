@@ -1,0 +1,94 @@
+/* ===== BASE ===== */
+body {
+  background-color: #f8f9fa;   /* chiaro bootstrap */
+  color: #212529;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+h1, h3 {
+  color: #212529;
+}
+
+p {
+  text-align: center;
+  color: #495057;
+  font-style: italic;
+  font-size: 1.1rem;
+}
+
+/* ===== LAYOUT ===== */
+#app-container {
+  padding: 2rem;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+
+/* ===== NAVBAR ===== */
+#navbar {
+  background-color: #ffffff;
+}
+
+.menu {
+  margin-left: auto;
+}
+
+.move-right {
+  flex-grow: 0;
+}
+
+/* ===== CARD ===== */
+.card {
+  background-color: #ffffff;
+  color: #212529;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  max-width: 300px;
+  margin: 1rem auto;
+  text-align: center;
+  border-radius: 6px;
+}
+
+.title {
+  color: #6c757d;
+  font-size: 1rem;
+}
+
+/* ===== FORM ===== */
+label {
+  color: #212529;
+}
+
+input {
+  margin-bottom: 0.5rem;
+}
+
+/* ===== BUTTON ===== */
+button {
+  border: none;
+  padding: 10px;
+  background-color: #0d6efd;   /* primary bootstrap */
+  color: #ffffff;
+  cursor: pointer;
+  width: 100%;
+  font-size: 1rem;
+  border-radius: 4px;
+}
+
+button:hover {
+  background-color: #0b5ed7;
+  opacity: 1;
+}
+
+/* ===== IMAGES ===== */
+.img {
+  max-width: 100px;
+  max-height: 100px;
+}

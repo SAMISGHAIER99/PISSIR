@@ -1,0 +1,16 @@
+﻿# Eclipse workspace (NON va su Git)
+.metadata/
+*.launch
+*.lck
+.recommenders/
+
+# Maven/Java build (NON va su Git)
+**/target/
+*.class
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
