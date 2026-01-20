@@ -42,6 +42,7 @@ public class UscitaManualePaidListener implements IMqttMessageListener {
         int caselloUscitaId = Integer.parseInt(parts[3]);
 
         // Registra uscita nel DB
+        System.out.println("sono sopra registra usicta conrolla se nel DB ce ");
         db.registraUscita(ticketId, caselloUscitaId);
 
         System.out.println("✅ Uscita completata e salvata nel DB");

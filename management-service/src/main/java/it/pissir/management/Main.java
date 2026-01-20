@@ -2,8 +2,10 @@ package it.pissir.management;
 
 //import it.pissir.management.mqtt;
 import mqtt.IngressoManualeListener;
+import mqtt.IngressoTelepassListener;
 import mqtt.UscitaManualePaidListener;
 import mqtt.UscitaManualeRequestListener;
+import mqtt.UscitaTelepassListener;
 import persistence.Database;
 import rest.RestApi;
 
@@ -45,6 +47,21 @@ public class Main {
             "pissir/uscita/manuale/+/paid",
             new UscitaManualePaidListener()
         );
+        
+     // ========== INGRESSO TELEPASS ========== ✅ NUOVO!
+        client.subscribe(
+            "pissir/ingresso/telepass/+/enter",
+            new IngressoTelepassListener()
+        );
+        System.out.println("[MANAGEMENT] In ascolto su pissir/ingresso/telepass/+/enter");
+        
+        
+     // ========== USCITA TELEPASS ========== ✅ NUOVO!
+        client.subscribe(
+            "pissir/uscita/telepass/+/exit",
+            new UscitaTelepassListener()
+        );
+        System.out.println("[MANAGEMENT] In ascolto su pissir/uscita/telepass/+/exit");
 
 
         // keep alive
@@ -72,36 +89,3 @@ public class Main {
 
 
 
-/*package it.pissir.management
-import static spark.Spark.*
-
-import mqtt.IngressoManualeListener
-import persistence.Database
-import rest.RestApi
-
-
-public class Main {
-
-    public static void main(String[] args) {
-        System.out.println("=== MANAGEMENT SERVICE AVVIATO ===");
-        System.out.println("In attesa di messaggi dai dispositivi IoT...");
-        Database db = new Database();
-
-        // TEST: ingresso manuale simulato
-        //db.registraIngresso("AB123CD", 1);
-        
-        // TEST USCITA
-        //db.registraUscita("AB123CD", 5); // TO
-        
-        // test reale DB
-        //db.testCaselli();
-        //Database db = new Database();
-        staticFiles.location("/frontend");
-        RestApi.start(db);
-     // MQTT
-        new IngressoManualeListener(db);
-
-        System.out.println("In attesa di REST / MQTT...");
-        System.out.println("In attesa di messaggi dai dispositivi IoT...");
-    }
-}*/
