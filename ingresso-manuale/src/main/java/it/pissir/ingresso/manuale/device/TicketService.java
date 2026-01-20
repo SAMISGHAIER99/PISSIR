@@ -2,16 +2,26 @@ package it.pissir.ingresso.manuale.device;
 
 import java.util.concurrent.atomic.AtomicInteger;
 
+/**
+ * Servizio per generare ID ticket univoci
+ * Formato: CASELLOID-TICKET-NUMERO
+ * Esempio: 1-TICKET-001, 3-TICKET-042
+ */
 public class TicketService {
-    private final String casello;
+
+    private final int caselloId;
     private final AtomicInteger counter = new AtomicInteger(0);
 
-    public TicketService(String casello) {
-        this.casello = casello;
+    public TicketService(int caselloId) {
+        this.caselloId = caselloId;
     }
 
+    /**
+     * Genera un ticket ID univoco
+     * Formato: {caselloId}-TICKET-{numero progressivo}
+     */
     public String generaTicketId() {
-        int n = counter.incrementAndGet();
-        return casello + "-" + String.format("%06d", n);
+        int num = counter.incrementAndGet();
+        return String.format("%d-TICKET-%03d", caselloId, num);
     }
 }

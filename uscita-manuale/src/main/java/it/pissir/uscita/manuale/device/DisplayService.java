@@ -8,7 +8,7 @@ public class DisplayService {
         System.out.println("=== USCITA MANUALE ===");
         System.out.println("Ticket: " + res.ticketId);
         System.out.println("Targa: " + res.targa);
-        System.out.println("Da: " + res.caselloIngresso);
+        System.out.println("Da: " + res.caselloIngressoId);
         System.out.println("Importo da pagare: € " + res.importo);
         System.out.println("=====================");
     }

@@ -1,19 +1,23 @@
 package it.pissir.ingresso.manuale.mqtt;
 
-public final class TopicRegistry {
-    private TopicRegistry() {}
+/**
+ * Registry dei topic MQTT per INGRESSO MANUALE
+ */
+public class TopicRegistry {
 
-    public static String ingressoManualeEnter(String casello) {
-        return "pissir/ingresso/manuale/" + casello + "/enter";
+    /**
+     * Topic per richiesta biglietto da parte dell'utente
+     * Esempio: pissir/user/1/request_ticket
+     */
+    public static String userRequestTicket(int caselloId) {
+        return "pissir/user/" + caselloId + "/request_ticket";
     }
 
-    // (opzionale) se vuoi ricevere ack dal management
-    public static String managementResponse(String deviceId) {
-        return "pissir/management/response/" + deviceId;
-    }
-
-    // topic “utente->dispositivo” per simulare il pulsante biglietto
-    public static String userRequestTicket(String casello) {
-        return "pissir/user/ingresso/manuale/" + casello + "/request_ticket";
+    /**
+     * Topic per notifica ingresso verso management
+     * Esempio: pissir/ingresso/manuale/1/enter
+     */
+    public static String ingressoManualeEnter(int caselloId) {
+        return "pissir/ingresso/manuale/" + caselloId + "/enter";
     }
 }

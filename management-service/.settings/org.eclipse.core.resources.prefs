@@ -1,4 +1,7 @@
 eclipse.preferences.version=1
+encoding//src/main/java/it/pissir/management/model/IngressoEvent.java=UTF-8
+encoding//src/main/java/it/pissir/management/model/UscitaRequest.java=UTF-8
+encoding//src/main/java/it/pissir/management/model/UscitaResponse.java=UTF-8
 encoding//src/main/java/mqtt/IngressoManualeListener.java=UTF-8
 encoding//src/main/java/mqtt/UscitaManualePaidListener.java=UTF-8
 encoding//src/main/java/mqtt/UscitaManualeRequestListener.java=UTF-8

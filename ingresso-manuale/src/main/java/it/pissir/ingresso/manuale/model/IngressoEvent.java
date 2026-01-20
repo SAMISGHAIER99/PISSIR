@@ -1,21 +1,19 @@
 package it.pissir.ingresso.manuale.model;
 
-import java.time.LocalDateTime;
-
 public class IngressoEvent {
     public String deviceId;
     public String ticketId;
     public String targa;
-    public String caselloIngresso;
+    public int caselloId;      // ✅ int invece di String
     public String timestamp;
 
     public IngressoEvent() {}
 
-    public IngressoEvent(String deviceId, String ticketId, String targa, String caselloIngresso, String timestamp) {
+    public IngressoEvent(String deviceId, String ticketId, String targa, int caselloId, String timestamp) {
         this.deviceId = deviceId;
         this.ticketId = ticketId;
         this.targa = targa;
-        this.caselloIngresso = caselloIngresso;
+        this.caselloId = caselloId;
         this.timestamp = timestamp;
     }
 }

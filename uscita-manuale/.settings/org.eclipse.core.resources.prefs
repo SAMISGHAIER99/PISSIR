@@ -1,2 +1,5 @@
 eclipse.preferences.version=1
 encoding//src/main/java/it/pissir/uscita/manuale/UscitaManualeApp.java=UTF-8
+encoding//src/main/java/it/pissir/uscita/manuale/device/CassaService.java=UTF-8
+encoding//src/main/java/it/pissir/uscita/manuale/model/UscitaRequest.java=UTF-8
+encoding//src/main/java/it/pissir/uscita/manuale/model/UscitaResponse.java=UTF-8
